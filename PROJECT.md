@@ -17,9 +17,11 @@ We distinguish how many groups appear after replating from how rapidly establish
 Spatial models let us ask how crowding and attachment to the plate might affect both processes.
 Neighbouring cells in an image can come from different founders, so group size alone cannot establish ancestry.
 
-In the shared research checkout, start at `rk_selection/.internal/README.md` for figure descriptions and reproduction
-notes. Use `staging/` for proposed figures and `throwaway/` for exploratory comparisons within `rk_selection/`.
-Unpublished images, analyses and review decisions stay local. Check the local research instructions before using those data.
+Read the [guide to the staged figures](rk_selection/README.md) alongside the
+[Figure 2 variant](rk_selection/staging/02_growth_trends_variant.png) for the day-one to day-three comparison.
+The review set includes both versions of Figure 2. The five PNGs remain candidates for review.
+In the shared research checkout, consult `AGENTS.local.md` and `rk_selection/.internal/README.md` before analysis.
+Raw data, exploratory comparisons, reproduction materials and review decisions stay local.
 
 **SUM-159 modelling.** The [hypoxia pilot](examples/sum159/README.md) asks which cells should share model parameters.
 One fit groups cells by recorded ancestry. The other groups them by genomic state inferred with chromosome measurements.

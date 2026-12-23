@@ -6,6 +6,9 @@ cloneID connects cancer cell culture histories with microscopy, molecular measur
 We use those data to study changes in growth and cell behaviour over successive passages. Current work includes
 SNU-668 r/K selection and mechanistic modelling of SUM-159 under changing oxygen conditions.
 
+The [SNU-668 figure guide](rk_selection/README.md) walks through the staged images panel by panel,
+including the change in relative cell abundance over the first three days after reseeding.
+
 The [project guide](PROJECT.md) explains which questions are open and what you can do with a public checkout.
 For a reproducible example, [rebuild the SUM-159 figure](docs/u01_calibration_draft/latest/README.md) from the
 included reporting data. The [pilot record](examples/sum159/README.md) distinguishes the two completed fits from
