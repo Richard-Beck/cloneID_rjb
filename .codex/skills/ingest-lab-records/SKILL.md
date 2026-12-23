@@ -12,9 +12,8 @@ description: >-
 Treat this file as a workflow directory. Select the smallest applicable workflow and read only its listed resources. Do not preload every
 reference or script.
 
-Follow the research direction in `AGENTS.md`: hypothesis selection extends the PhysiCell baseline explicitly; this skill supplies
-laboratory evidence and database maintenance without invoking historical hypothesis runners or planning deliverables. When locating image,
-mask or per-cell feature evidence, use only CellSegmentations recursively, with `CELLSEGMENTATIONS_ROOT` or an explicit machine-local path.
+Follow `AGENTS.md` for research scope and data handling. This skill supplies experimental evidence and database maintenance.
+Use only CellSegmentations for images, masks and per-cell features. Set `CELLSEGMENTATIONS_ROOT` or supply the local mount path.
 The RED root is `/share/lab_crd/CellSegmentations`; the workstation uses its own mount. Preserve relative paths in references.
 
 ## Workflows

@@ -1,12 +1,30 @@
 ---
-editor_options: 
-  markdown: 
+editor_options:
+  markdown:
     wrap: 144
 ---
 
 # Agent Notes for cloneID_rjb
 
+Start with [PROJECT.md](PROJECT.md) and the [daily work log](WORKLOG.md). Read `AGENTS.local.md` at the repository root
+when present. It contains additional instructions for unpublished work. Keep that file local.
 Ignore all skills in the deprecated_skills folder.
+
+## Research and publication
+
+- Follow the user's question. For mechanistic comparisons, use [the modelling workflow](docs/workflow.md) and state
+  which baseline and model change you are comparing. The older hypothesis runners and seed plans are historical.
+- Keep raw snapshots, processed data, the live laboratory database, detailed manifests, private provenance and unpublished
+  findings out of Git. Use [the data guide](docs/skills.md) for storage locations. Update the live instance/protocol
+  database serially and validate each bounded change.
+- For SNU-668 r/K selection, follow the local instructions and `rk_selection/.internal/README.md` before analysis or figure
+  work. Use only verified CLONEID anaMorph masks for SNU-668 r1–r3 and downstream analyses. If local protocol or quality
+  checks are unavailable, flag the gap before interpreting those measurements. Keep reviews local. Changes to core
+  figures require explicit user approval.
+- Maintain one short entry per active day in `WORKLOG.md`, newest first. Lead with the scientific question.
+  Record what Richard requested, what was delivered, the result and where each thread stopped. Identify staged
+  figures and panels when relevant. Label inferred motivations and distinguish simulations from observations.
+  Keep durable procedures in the relevant guide. Skip backfills, individual tool actions and unpublished details.
 
 ## Storage and compute budgets (2026-10-17)
 
@@ -37,35 +55,6 @@ shared-storage products as well as files under the checkout. Never expand storag
 Respect disk and compute limits while finishing the workflow: harvest available checkpoints, report incomplete or poor results honestly,
 and run cleanup instead of abandoning the report at a quality threshold or resource limit. Report measured CPU-hours, elapsed time and
 post-cleanup storage. Resource budgets do not authorize deleting source code, irreplaceable input evidence or another agent's active work.
-
-## Current direction (2026-10-16)
-
-Stricken text below (2026-09-21) is not necessarily entirely superseded but should be viewed with healthy skepticism. 
-
-
-
-## ~~Current research direction (2026-09-21)~~
-
-~~All prior hypothesis-testing workflows and plans are deprecated, including hypothesis-workflow instructions still present in skills or
-reference documents. Start new user-specified hypotheses from `dev/physicell_baseline/workflow.md`: a concrete modelling example and
-counterfactual to extend explicitly. Do not automatically invoke legacy hypothesis runners, model-selection requirements, or planning
-deliverables. Database preparation and laboratory-record maintenance remain supporting infrastructure. The output-location and local-state rules
-below still apply.~~
-
-~~This project is being used to test automated agentic research workflows. When working on a hypothesis test, keep all outputs within a single
-folder, by default `hypothesis_tests/<YYYYMMDD_HHMMSS><_optional_descriptive_identifier>/*`. Ignore ALL outputs from old hypothesis test runs.~~
-
-~~The narrow exception is reusable per-analysis-group longitudinal evidence: canonical growth and spatial products belong under
-`data/longitudinal_analysis/<analysis_group_id>/`. The hypothesis-specific canonical audit, report, figures, interpretation, and downstream work
-must remain in the current hypothesis-test folder. Reuse canonical products through `data/`; never recover them from an old hypothesis-test
-run.~~
-
-~~For other ad-hoc requests which are not part of a current hypothesis-testing workflow, default to project-local `tmp/` or `dev/` folders
-unless directed otherwise.~~
-
-~~Raw cloneID snapshots under `core_data/`, derived outputs under `data/`, and the live Markdown instance/protocol database under
-`lab_records/instance_protocol_db/` are local state and must not be committed. Refresh and promote core data only through the documented cloneID
-database skill workflow. Update the Markdown database serially and validate it after every bounded turn.~~
 
 ## Imaging and segmentation data
 
@@ -112,7 +101,10 @@ Do not add Slurm array throttles such as `--array=1-100%10` by default. A `%` li
 filesystem, scheduler, or user-requested reason to cap concurrency. When a higher-concurrency QOS is chosen for many small jobs, leaving the
 array unthrottled is usually the intended behavior.
 
-##Subagents/Teams. Two main modes for teamwork: 1) When the user asks you to work *with/in/as-part-of* a team, self-organize into whatever
-hierarchy seems most effective for the given task (subject to any explicit user requests). 2) When the user asks you to *launch/deploy* a team,
+## Subagents and teams
+
+1. When the user asks you to work *with/in/as-part-of* a team, self-organize into whatever
+hierarchy seems most effective for the given task (subject to any explicit user requests).
+2. When the user asks you to *launch/deploy* a team,
 create a subagent team but do not participate in the team or attempt to micromanage it. The initiating agent's role is to create a team quickly
 and return to the user thread immediately, without overseeing the team's progress.

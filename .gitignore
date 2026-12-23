@@ -56,3 +56,12 @@
 /_site/
 /lab_records/instance_protocol_source_snapshots/
 *.tar.gz.gpg
+
+# Local research instructions, unpublished reviews, source archives and drafts
+/AGENTS.local.md
+/rk_selection/
+/POSSIBLE_MISSING_TIFFS/
+/docs/u01_calibration_draft/.local/
+/docs/u01_calibration_draft/revisions/
+/docs/u01_calibration_draft/lost and found/
+/docs/curr_prop_26_10_13.tex

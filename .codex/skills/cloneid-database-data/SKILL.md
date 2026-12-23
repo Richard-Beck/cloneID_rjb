@@ -13,10 +13,9 @@ Database refresh is opt-in; never run it merely because inputs may be stale.
 
 ## Current research direction
 
-Follow `AGENTS.md`. New user-specified hypotheses start from `dev/physicell_baseline/workflow.md` and explicitly extend its concrete model
-and counterfactual. Prior hypothesis workflows, automatic model-selection requirements and planning deliverables are deprecated, including
-those retained in this skill's historical references. Database preparation supports the chosen model; it does not prescribe a hypothesis
-workflow. Use the repo-local `physicell-modeling` skill for requested simulator calibration and reporting.
+Follow `AGENTS.md` and the user's question. For requested model calibration or comparison, see the
+[modelling workflow](../../../docs/workflow.md) and the repo-local `physicell-modeling` skill.
+Treat legacy hypothesis runners, model-selection rules and planning deliverables as historical material.
 
 Imaging and segmentation evidence comes only from **CellSegmentations**, including all subdirectories and per-cell feature outputs.
 Resolve the root from `CELLSEGMENTATIONS_ROOT` or an explicitly supplied path. On RED it is `/share/lab_crd/CellSegmentations`; on the

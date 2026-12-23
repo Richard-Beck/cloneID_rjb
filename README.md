@@ -1,19 +1,15 @@
-# cloneID agentic research workflows
+# cloneID research workflows
 
-This repository supports reproducible, agent-assisted research with cloneID data. It brings together the reusable workflows needed to
-reconstruct cell-culture lineages from the cloneID database, connect those lineages to laboratory-notebook evidence, organize experimental
-instances and protocols, and fit mechanistic cell-growth models.
+**[Project guide](PROJECT.md)** · [Daily work log](WORKLOG.md) · [Data access](docs/skills.md) · [Working instructions](AGENTS.md)
 
-The repository tracks reusable workflow code, Codex skills, example configuration, selected figures/text and the compact reporting data
-needed to rebuild the approved figure. Full analysis datasets, raw database snapshots, the live laboratory-record knowledge base and
-private provenance remain local.
+cloneID connects cancer cell culture histories with microscopy, molecular measurements and laboratory records.
+We use those data to study changes in growth and cell behaviour over successive passages. Current work includes
+SNU-668 r/K selection and mechanistic modelling of SUM-159 under changing oxygen conditions.
 
-**Checkpoint status:** both pilots are complete and the [figure and calibration text](docs/u01_calibration_draft/latest/calibration.md)
-use those results. The first fresh attempt stopped at a restrictive parent-selection rule. The revised runner treats parent scarcity
-and incomplete native evidence as reported limitations and increases parallel search breadth. Replacement scratch run
-`20261017_152845_sum159_baseline_scratch` was canceled after storage exhaustion. Compact results and the accepted figure are retained;
-a fresh workflow with bounded transient output is being prepared under the project disk and CPU limits. See the [SUM-159 example](examples/sum159/README.md) for the outcome and the
-[workflow](docs/workflow.md) for the fitting boundary and procedure.
+The [project guide](PROJECT.md) explains which questions are open and what you can do with a public checkout.
+For a reproducible example, [rebuild the SUM-159 figure](docs/u01_calibration_draft/latest/README.md) from the
+included reporting data. The [pilot record](examples/sum159/README.md) distinguishes the two completed fits from
+the subsequent attempts to repeat the workflow from scratch.
 
 <!-- baseline-calibration:start -->
 <!-- Mirrored from docs/u01_calibration_draft/latest/calibration.md; keep text and legend synchronized. -->
@@ -29,14 +25,14 @@ We implemented a PhysiCell model and multimodal calibration workflow, piloted in
 The [3.55 MB figure data bundle](docs/u01_calibration_draft/latest/DATA_BUNDLE.md) rebuilds this approved figure without the local pilot
 directories. Rebuild commands and pinned dependencies are in the [figure README](docs/u01_calibration_draft/latest/README.md).
 
-## High-level replication sequence
+## Preparing a new analysis
 
 1. Populate `core_data/` with a local snapshot of the cloneID database.
 2. Validate the snapshot and generate the cleaned metadata graph, coherent lineage spans, and availability manifests under `data/`.
 3. Extract and compress the relevant laboratory notebooks.
 4. Ingest the notebook and lineage evidence into the live instance/protocol database under `lab_records/instance_protocol_db/`.
-5. Freeze the prepared measurements and experimental design, fit the lineage-determined and perspective-guided baselines, then evaluate
-   hypothesis-driven changes against the chosen baseline.
+5. For modelling studies, freeze the prepared measurements and experimental design. Choose a baseline relevant to the question,
+   then compare it with the proposed modification. See the [modelling workflow](docs/workflow.md).
 
 Start with the [user guide](docs/skills.md) for encrypted snapshot setup, machine-local imaging paths, example requests and output locations.
 See [snapshot publishing](docs/publishing.md), [imaging data guidance](docs/imaging-data.md) and the
@@ -110,4 +106,5 @@ material, not current instructions.
 - `lab_records/instance_protocol_db/`: live local experimental-instance and protocol knowledge base.
 - `tmp/`, `dev/`, and `hypothesis_tests/`: temporary development work and run-specific outputs.
 
-These paths are excluded from version control except for small README files that document their intended use.
+Keep research outputs and private provenance local. Git tracks selected documentation, reusable examples and the approved
+SUM-159 figure bundle. The shared checkout also has a local `rk_selection/` review area for unpublished work.

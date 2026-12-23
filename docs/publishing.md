@@ -51,8 +51,18 @@ Commit the selected skills, docs, scripts, and page/workflow source first. Attac
 or password. Release attachments are stored separately from Git objects.
 
 The Pages workflow must be present on the repository’s default branch before it can be dispatched. Integrate the reviewed checkpoint
-into that branch before publication. After pushing the checkpoint commit, use the publication helper. Replace the example tag and commit SHA with the selected snapshot tag
-and full pushed checkpoint commit SHA:
+into that branch before publication. After pushing the checkpoint commit, rebuild and publish in one command:
+
+```sh
+python3 scripts/rebuild_downloads.py
+```
+
+This prompts for a new shared password twice, packages and verifies the existing source plan into a fresh Git-ignored output directory,
+publishes a new timestamped release targeting the current commit, and dispatches the Pages workflow. GitHub Pages must already be configured
+to use GitHub Actions. The command stops if any step fails.
+
+To publish assets that have already been packaged, use the publication helper. Replace the example tag and commit SHA with the selected
+snapshot tag and full pushed checkpoint commit SHA:
 
 ```sh
 python3 scripts/publish_checkpoint.py --assets tmp/checkpoint/encrypted --tag snapshots-YYYYMMDD --target PUSHED_COMMIT_SHA

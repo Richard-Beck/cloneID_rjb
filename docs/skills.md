@@ -59,8 +59,8 @@ The reusable runner is `scripts/run_baselines.py`, backed by the modelling skill
 `examples/sum159/baseline.json`. Its default is a dry run; the example has scientific execution disabled. The first fresh attempt
 completed lineage fitting and stopped at a restrictive competitive-parent rule. The revised runner continues through scarce candidate
 pools and incomplete native evidence with explicit limitations, and widens parallel fitting under the agreed CPU cap. The new scratch
-run was canceled after storage exhaustion. Its compact records are retained; a storage-aware fresh run is being prepared. See the example for the recorded outcome, local inputs and commands. Other model comparisons remain available when
-requested; the historical stationary/constant/adaptation comparison is not the definition of these two baselines.
+run was canceled after storage exhaustion. The current runner checks storage reservations before execution.
+See the example for the recorded outcome, local inputs and commands.
 
 A skill follows your requested scope. Explicitly agreed scientific choices and budgets carry forward; repeat approval is not required
 for the same decision.
@@ -85,6 +85,7 @@ The relevant skill entrypoint links its validators and workflows. Useful read-on
 ```bash
 python3 .codex/skills/cloneid-database-data/scripts/validate_core_inputs.py
 python3 .codex/skills/ingest-lab-records/scripts/validate-instance-protocol-db.py --help
+python3 scripts/validate_instance_protocol_span_ledger.py lab_records/instance_protocol_db
 python3 .codex/skills/physicell-modeling/scripts/test_package.py
 python scripts/run_baselines.py mock --config examples/sum159/baseline.json --output tmp/baseline_mock
 ```
