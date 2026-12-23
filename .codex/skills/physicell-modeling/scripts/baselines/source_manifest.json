@@ -1,0 +1,207 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "60ccc3ac2090b4b0607cae9db85e6a0bee172b5823ae01117d5055d68852a42e"
+    },
+    {
+      "path": "__init__.py",
+      "sha256": "55bb341981362d7e18f1fc4b70453c439b0c308ca87cf9f1de2345d29cece1ce"
+    },
+    {
+      "path": "assets/native_frame_protocol.h",
+      "sha256": "fb718df948736e293dcba28af93a7d0f6d24e56cfd36577fadf38b680ff0d7f3"
+    },
+    {
+      "path": "assets/perspective/physicell/PhysiCell_phenotype.cpp.patch",
+      "sha256": "debc09d7781d7ea5269f45614f6e77a0c770b1b31a4bb7126931153f04894943"
+    },
+    {
+      "path": "assets/perspective/physicell/PhysiCell_settings.xml",
+      "sha256": "85e7bb25d32b81b9aeae60996ebdb06f03425681aeb3d992f3948dc6d94ae4c8"
+    },
+    {
+      "path": "assets/perspective/physicell/core_patch_origin.json",
+      "sha256": "8e07a498406cb651f8cb83c34262b10b43d8a5e4f8baff932f523c5a74446613"
+    },
+    {
+      "path": "assets/perspective/physicell/main.cpp",
+      "sha256": "c3e54c76c64f9ddcec17aebfa63dd7dbf96e71fce466b8636e94561061ef9056"
+    },
+    {
+      "path": "assets/perspective/physicell/wgd_runtime.h",
+      "sha256": "f8be3dd146ef247ba88e67867e9f1b23228fc19b0ba47f5070b436a21f484da7"
+    },
+    {
+      "path": "budget_harvest.py",
+      "sha256": "f25babbb52ea4a27214275c75b989a5b4d0e2c32655b21f15cb5af8701656050"
+    },
+    {
+      "path": "budget_harvest_mock.py",
+      "sha256": "983cd9c08e6d304c7ac0e25ecc241d97d2e21270f3a4556a1cf176ad30386a4c"
+    },
+    {
+      "path": "campaign_budget.py",
+      "sha256": "2f0ac985709d439d3cd128b4d559e126252b924f444a3ea7c7c60b1d54a5e978"
+    },
+    {
+      "path": "contracts.json",
+      "sha256": "783caed571b9814ac8f6c97af63afd346f7883bd15d9357b346beced942151f5"
+    },
+    {
+      "path": "interfaces/accounting.csv",
+      "sha256": "1e6098bede65aa28c8ddf4a776db2ccc22af495ea30d4c4eab3a749380dcecd9"
+    },
+    {
+      "path": "interfaces/cellsegmentations_manifest.csv",
+      "sha256": "0127e96ddaccffadffc1c6285fb3e0568828864c393c3391f7d6e24911c2925e"
+    },
+    {
+      "path": "mock_validation.py",
+      "sha256": "01a4eaebad335817e2a362feacb0315651ed15407e503a85c9528359e3252372"
+    },
+    {
+      "path": "native_pool.py",
+      "sha256": "dc3e1579d454c050159a8e8ce5656ea925b2085a51d89ed4594fffa76f67d8ff"
+    },
+    {
+      "path": "portability_checks.py",
+      "sha256": "453f3c535d1e69112b415851d6b46bf7c433ab358fee194f4bda62f8ecda0593"
+    },
+    {
+      "path": "robust_mock.py",
+      "sha256": "647d61df94ec262b7a075fd2e7108dc886d2c9bf3757217c3a0ae035476a2073"
+    },
+    {
+      "path": "scheduler.py",
+      "sha256": "46103344d4379977a3754f0442ddc190347c0c21ebc41dda012c5992c222f671"
+    },
+    {
+      "path": "source_origins.json",
+      "sha256": "45ab904c533c94cbabca7724201d8282a41b2c95e69a6362fee4ff77dbd44721"
+    },
+    {
+      "path": "storage_aware_mock.py",
+      "sha256": "f48795e78d5a196bfaa3372506e6974e82342f085ff6baa036a8119e628150bb"
+    },
+    {
+      "path": "storage_budget.py",
+      "sha256": "1280c42004620c0fef2a8bf73e3f91c25d41bdd526bb06981e3ad9706395bfc7"
+    },
+    {
+      "path": "storage_ledger_mock.py",
+      "sha256": "08a947e5bfcd4263b2e6bc1d0177a260088e753d12fe10ab14d9924819d95bb7"
+    },
+    {
+      "path": "synthetic_data.py",
+      "sha256": "2dd3dd6fa37780e1deabd5e64d8b2f28c02cf4956c2d491f928a7db047f926b4"
+    },
+    {
+      "path": "terminal.py",
+      "sha256": "2f7fb9f1ae3c9eb0f2737808ff931aad2d9b15118a2d8588dfe254668a27569b"
+    },
+    {
+      "path": "terminal_mock.py",
+      "sha256": "ece21a45d3d9630aa7a3a2affb0b5d1407933eb2eaab3f52f6ccc4b31ae26695"
+    },
+    {
+      "path": "vendor/assets/physicell/PhysiCell_settings.xml",
+      "sha256": "85e7bb25d32b81b9aeae60996ebdb06f03425681aeb3d992f3948dc6d94ae4c8"
+    },
+    {
+      "path": "vendor/assets/physicell/baseline_runtime.cpp",
+      "sha256": "817ef42a3c2e784c530c74b1387c7fcde63dbbabcc056d5322cf8441e066f500"
+    },
+    {
+      "path": "vendor/bounded_trace.py",
+      "sha256": "ab11f8bcc350b03bd00d0b7520508caa5400ba735cbb378856c9af2e1b9f821f"
+    },
+    {
+      "path": "vendor/core/__init__.py",
+      "sha256": "bc9586bef59a45ff466f7d06cc92687e3902074e835ca49955424507145d764c"
+    },
+    {
+      "path": "vendor/core/assumptions.py",
+      "sha256": "54a04dfc8780ea65b9c74ef1992fb701c7f3b3d9a82485e126732b4dac390b97"
+    },
+    {
+      "path": "vendor/core/colony.py",
+      "sha256": "822dc717d86e79708fbbf6bf98b155506d6ddad2b1e226f254ee1c96d6b66df1"
+    },
+    {
+      "path": "vendor/core/fields.py",
+      "sha256": "d54ddcabf8a12e22dc4f599b34afe95321abc36f3023530a65ffbd388f3135c9"
+    },
+    {
+      "path": "vendor/core/fitting.py",
+      "sha256": "3b826b8e2357025edc385d2d046f53cc9496b2d52aa9e27461de1264d7cf429d"
+    },
+    {
+      "path": "vendor/core/spatial.py",
+      "sha256": "4009309a849a28c4a5ac6c5ab1a3df4dc50bc1c502dac6fa514ae398cff666e8"
+    },
+    {
+      "path": "vendor/core/transfer.py",
+      "sha256": "c1d893e10d6adfbf6fb8e894937e4bb8e827264140697279828dd0e526040782"
+    },
+    {
+      "path": "vendor/lineage_model.py",
+      "sha256": "bfe770516e9ced1a738d7e8af54e6ef537047922e7440e1dd08e085cef97a186"
+    },
+    {
+      "path": "vendor/native_diagnostics.py",
+      "sha256": "325470f9f1617febf1b7161960c6b5e017d166ce9760a01dfe93c5368f656c61"
+    },
+    {
+      "path": "vendor/native_refinement.py",
+      "sha256": "4914b16955444595b630d5bacd2b5bb36a69211f4932fe5490d01978959b15e0"
+    },
+    {
+      "path": "vendor/native_stream.py",
+      "sha256": "af3a8ecf54cf526d21789924533899b0554502566ce61756eb7d6982b6f065a4"
+    },
+    {
+      "path": "vendor/native_stream_mock.py",
+      "sha256": "17a5aac1a38ff760e5c0af284eb898581b2d29f6c5cb81ce6afeabe0bc8d5f93"
+    },
+    {
+      "path": "vendor/native_support.py",
+      "sha256": "53c24343f65f522ab0d6f5091ed7962378836422dddbaeccf13bacbfd37b281a"
+    },
+    {
+      "path": "vendor/native_support_mock.py",
+      "sha256": "f2d84ed7729cce81222a95b21090016219b10cee64fa5df496b3a66ba8edf6b9"
+    },
+    {
+      "path": "vendor/perspective_model.py",
+      "sha256": "e05241c9c49b4ec3777a9f59cfa1c3b247081dc6c1be02a7d28d73c04ca0577e"
+    },
+    {
+      "path": "vendor/perspective_search.py",
+      "sha256": "d3680e4a8013ac18c7ddd42ae147c6d2c71f9e6b5026095b3ff6943817473893"
+    },
+    {
+      "path": "vendor/sampling_plan_mock.py",
+      "sha256": "3db8f799a12df6a832d02ad5e0e4b60381ec847feced3d088b0b620998d434ff"
+    },
+    {
+      "path": "vendor/wgd_colony.py",
+      "sha256": "f5c1b8737f0a63e373ffe7ddf5d49015f34f5a0978b1d57779374235f8870806"
+    },
+    {
+      "path": "vendor/wgd_transfer.py",
+      "sha256": "76c8674bfab0751d3b3d894f947cb54c679d6662564ea3b3ba4ad1b5d8a81972"
+    },
+    {
+      "path": "workflow.py",
+      "sha256": "88874c49d4c3159e209659dd1a3d4f7310df8925286c7f8c95b1edf157f25cdb"
+    }
+  ],
+  "repository_files": [
+    {
+      "path": "scripts/run_baselines.py",
+      "sha256": "e6e6b2786d9bafdf77d944a64da4dd69dc7242c36f01ed45884ceffd5f3f1540"
+    }
+  ],
+  "scope": "Public source/assets only; runtime data/config/binary identities are frozen per run."
+}
