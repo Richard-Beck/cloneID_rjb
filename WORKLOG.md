@@ -26,3 +26,33 @@ Both were delivered for inspection.
 survival could explain the crossover in growth performance between early- and late-era populations. I am not
 yet sure what specific mechanism he has in mind or how he envisages connecting it to the evolutionary changes
 observed in these lineages.
+
+### Addendum
+
+**Growth immediately after reseeding**
+
+Approximately one day after reseeding, the total colony count is higher in earlier passages of the r-selection experiment. This could reflect better establishment or a higher initial seeding density.
+
+However, the accompanying rightward shift in colony-size distributions provides stronger evidence that cells from earlier passages grow more rapidly immediately after reseeding than cells from later passages.
+
+This is consistent with adaptation to conventional, higher-density passaging conditions. The figures and accompanying descriptions should be refined to communicate this evidence more clearly.
+
+**Selection for territory acquisition versus sustained expansion**
+
+High-density passaging may favour rapid establishment and the first few divisions, allowing cells to secure attachment surface before confluence. Sparse passaging may instead favour sustained colony expansion.
+
+**Proposed mitotic mechanism**
+
+Mitotic detachment may be particularly risky in densely seeded cultures because opportunities for reattachment are limited. Expanding colonies in otherwise sparse cultures have access to unoccupied surface, potentially favouring continued proliferation.
+
+The objective is to explain both growth phenotypes with as few mechanistic assumptions as possible.
+
+**Microscopy review**
+
+The contact sheets were inspected for evidence of reduced mitotic activity in larger early-era colonies. Mitotic cells were visible, but no clear pattern was identified. This remains a possible avenue for further investigation.
+
+**Whole-genome doubling**
+
+Accumulation through recurrent, irreversible, fitness-neutral genome doubling is an expected model behaviour, rather than an interesting explanatory result in itself.
+
+The question to address is why the r-selection protocol yielded whole-genome doubling in one of the lineages.
