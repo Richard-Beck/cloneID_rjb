@@ -12,3 +12,7 @@ Test whether r2 cells keep dividing at higher local crowding than r1 and r3 cell
 - Limits: 4 CPUs, 2 hours, no Slurm array larger than 20 tasks. No new downloads.
 - Success criterion: the half-readout coverage for r2 compared with the mean of r1 and r3, with intervals.
 - Deliverable: a brief, public-safe PASS/FAIL/BLOCKED status in a result entry below this request, with a commit subject beginning `[HPC result] cid-crowd-edge-01`. Keep the numerical results, figures and any unpublished findings local in the research checkout, and report where they are without internal paths. Do not change staged or core figures.
+
+### Result
+
+**BLOCKED.** The requested comparison could not be estimated reliably from the available inputs. The local r/K selection review folder contains the report and supporting checks under `throwaway/cid-crowd-edge-01`. Staged and core figures are unchanged.
