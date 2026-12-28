@@ -43,3 +43,10 @@ whether the summarized data reachable from the repo should be augmented.
   - Locally: the full inventory and the Part 2 proposals, reported without internal paths.
   - A brief status entry below this request, with a commit subject beginning `[HPC result] cid-data-inventory-01`. If the earlier block of
     cid-crowd-edge-01 came from a missing input, name which one in public-safe terms.
+
+### Result
+
+**COMPLETE.** The [availability guide](rk_selection/DATA_AVAILABILITY.md) covers the r and K series.
+The local r/K review named `cid-data-inventory-01` contains the full inventory and proposals.
+The earlier crowding comparison lacked a linked mitotic or rounded-cell call and enough matched groups
+with an uncrowded reference across lineages and windows. No figures changed.

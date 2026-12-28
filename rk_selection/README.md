@@ -1,5 +1,7 @@
 # SNU-668 r-selection | Guide to the staged figures
 
+[Check imaging availability by lineage, passage and visit](DATA_AVAILABILITY.md) before requesting an analysis.
+
 **Why do early-passage cultures appear to get ahead just after reseeding, only to fall behind a few days later?**
 Start with [Figure 2, variant](staging/02_growth_trends_variant.png), panels C–F. Near day 1, early passages
 have more multicell groups per photographed field. Near day 3, the two eras have almost the same number of

@@ -1,5 +1,12 @@
 # Daily work log
 
+## 2026-12-28 — SNU-668 r/K imaging availability
+
+Which visits can support comparisons of cell size, crowding and growth? Richard requested an inventory
+and an assessment of the staged summaries. The public availability guide describes coverage and quality
+checks. The detailed inventory and proposals remain local. The crowding comparison still lacks sufficient
+matched observations or a validated cell-state readout. Figures 1–4 are unchanged.
+
 ## 2026-12-23 — SNU-668 r/K selection
 
 Richard is investigating why early-era r-selected populations appear to establish and grow faster immediately
